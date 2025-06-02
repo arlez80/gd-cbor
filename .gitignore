@@ -1,0 +1,12 @@
+Thumbs.db
+.import/*
+.godot/*
+test/*
+*.import
+*.uid
+.editorconfig
+default_env.tres
+icon.svg
+project.godot
+TestScene.tscn
+TestScene.gd
